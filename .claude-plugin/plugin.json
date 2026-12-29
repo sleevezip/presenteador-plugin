@@ -1,15 +1,23 @@
 {
   "name": "presenteador",
   "displayName": "Presenteador",
-  "version": "1.0.0",
-  "description": "Salva os presentes escolhidos na conversa em uma lista do Presenteador, com um link para família e amigos.",
+  "version": "1.1.0",
+  "description": "Ideias curadas de presentes, checklists por ocasião e listas compartilháveis no Presenteador, com link para família e amigos.",
   "author": {
     "name": "Presenteador",
     "url": "https://www.presenteador.com.br"
   },
   "homepage": "https://www.presenteador.com.br/minha-lista/chatgpt-e-claude",
   "license": "MIT",
-  "keywords": ["presentes", "lista de presentes", "aniversário", "chá de bebê", "casamento"],
+  "keywords": [
+    "presentes",
+    "ideias de presente",
+    "lista de presentes",
+    "checklist",
+    "aniversário",
+    "chá de bebê",
+    "casamento"
+  ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.presenteador.com.br/minha-lista/chatgpt-e-claude",
   "supportUrl": "https://www.presenteador.com.br/contato",

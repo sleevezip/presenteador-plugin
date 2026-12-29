@@ -1,6 +1,6 @@
 {
   "name": "presenteador",
-  "description": "Listas de presentes do Presenteador no Claude.",
+  "description": "Ideias de presentes, checklists e listas do Presenteador no Claude.",
   "owner": {
     "name": "Presenteador"
   },
@@ -8,7 +8,7 @@
     {
       "name": "presenteador",
       "source": "./",
-      "description": "Salva os presentes escolhidos na conversa em uma lista do Presenteador, com um link para família e amigos."
+      "description": "Ideias curadas de presentes, checklists por ocasião e listas compartilháveis no Presenteador, com link para família e amigos."
     }
   ]
 }
