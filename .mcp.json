@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "presenteador": {
+      "type": "http",
+      "url": "https://www.presenteador.com.br/api/mcp"
+    }
+  }
+}
